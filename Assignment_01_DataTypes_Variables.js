@@ -269,3 +269,5 @@ console.log(x); // SyntaxError: Identifier 'x' has already been declared
 19.Can a variable declared with var be declared again in the same scope?
 20.Which is generally preferred for variables whose value should not change: let or const?
 */
+
+console.log(true+true);
